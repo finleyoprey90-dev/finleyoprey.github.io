@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Finley O’Prey – Carlisle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+header {
+  background: #0b2e59;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+nav {
+  background: #061d3a;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #0b2e59;
+}
+
+footer {
+  background: #061d3a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>FINLEY O’PREY</h1>
+  <p>Young advocate from Carlisle for fairness, opportunity, and dignity</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#issues">Issues</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome</h2>
+  <p>
+    My name is Finley O’Prey. I am a young person from Carlisle who believes the UK
+    should be a place where everyone is treated fairly, supported properly, and
+    given real opportunities to succeed.
+  </p>
+  <p>
+    This website exists to document my values, the causes I care about, and the work
+    I aim to do in my community now and in the future.
+  </p>
+</section>
+
+<section id="about">
+  <h2>About Finley</h2>
+  <p>
+    I am from Carlisle in Cumbria. I care deeply about fairness, dignity, and making
+    sure people are not ignored by the systems that are supposed to protect them.
+  </p>
+  <p>
+    I believe young people should have a voice in decisions that affect their lives,
+    especially around education, mental health, and opportunities to work and build
+    a future.
+  </p>
+</section>
+
+<section id="issues">
+  <h2>My Main Issues</h2>
+
+  <h3>Immigration</h3>
+  <p>
+    Immigration should be fair, humane, and based on respect. People who contribute
+    to society deserve to be treated with dignity, and systems should be efficient,
+    safe, and just.
+  </p>
+
+  <h3>Education</h3>
+  <p>
+    Every young person deserves a high-quality education that supports their needs,
+    talents, and ambitions — no matter their background or circumstances.
+  </p>
+
+  <h3>Youth Mental Health</h3>
+  <p>
+    Mental health support for young people must be accessible, early, and real.
+    No one should have to struggle alone because services are slow or unavailable.
+  </p>
+
+  <h3>Jobs</h3>
+  <p>
+    Young people need clear pathways into work, training, and stable careers.
+    Employment should offer dignity, security, and a future to build on.
+  </p>
+
+  <h3>The Law Being Fair</h3>
+  <p>
+    The law should protect everyone equally. No one should be treated unfairly
+    because of who they are, where they come from, or their situation.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Projects & Advocacy</h2>
+  <p>
+    This section will grow over time. It will include writing, community projects,
+    advocacy work, and campaigns focused on fairness, wellbeing, and opportunity.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>
+    You can contact me for media, community projects, or collaboration.
+  </p>
+  <p>
+    Email: <strong>finley@example.com</strong>
+  </p>
+  <p>
+    (Replace this with a real email address when you are ready.)
+  </p>
+</section>
+
+<footer>
+  <p>© Finley O’Prey — Carlisle</p>
+</footer>
+
+</body>
+</html>
